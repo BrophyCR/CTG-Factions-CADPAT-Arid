@@ -1,0 +1,27 @@
+SCR_LoadoutManager : "{AA4E7419A1FF65B0}Prefabs/MP/Managers/Loadouts/LoadoutManager_Base.et" {
+ ID "56B2B47708C4F23A"
+ m_aPlayerLoadouts {
+  SCR_FactionPlayerLoadout "{B917F9BAC6944ACF}" : "{B4DDCCB947B33AAB}Configs/Loadouts/Loadout_CTG_Arid_Sniper.conf" {
+  }
+  SCR_FactionPlayerLoadout "{8479B93CED7D67FD}" : "{5F469D370BE3C2AC}Configs/Loadouts/Loadout_CTG_Arid_AntiTank.conf" {
+  }
+  SCR_FactionPlayerLoadout "{48FC61FDF85B4958}" : "{A3063FBCA639A09B}Configs/Loadouts/Loadout_CTG_Arid_Rifleman.conf" {
+  }
+  SCR_FactionPlayerLoadout "{AEC9893EBB0B79CA}" : "{ACCBE8D3E8C89F2F}Configs/Loadouts/Loadout_CTG_Arid_C9Gunner.conf" {
+  }
+  SCR_FactionPlayerLoadout "{77689E60B0579F1D}" : "{B763C563A977B579}Configs/Loadouts/Loadout_CTG_Arid_Breacher.conf" {
+  }
+  SCR_FactionPlayerLoadout "{8ADEA262C391EDE8}" : "{57470A927E183AD0}Configs/Loadouts/Loadout_CTG_Arid_Grenadier.conf" {
+  }
+  SCR_FactionPlayerLoadout "{6D1A7819FA5E1A96}" : "{86F3D8AA811C0D8A}Configs/Loadouts/Loadout_CTG_Arid_Engineer.conf" {
+  }
+  SCR_FactionPlayerLoadout "{95CD37802D1350C2}" : "{209202148E347E0F}Configs/Loadouts/Loadout_CTG_Arid_Medic.conf" {
+  }
+  SCR_PlayerArsenalLoadout "{56CD95A1DF910843}" {
+   m_sLoadoutName "CTG Saved Kit"
+   m_sLoadoutResource "{06DA438338C23717}Prefabs/Characters/CTG_Arid/Character_CTG_Arid_Base.et"
+   m_sLoadoutImage "{2B0877799B9B6C66}UI/Textures/EditorPreviews/Characters/BLUFOR/US_Army/Character_US_Rifleman.edds"
+   m_sAffiliatedFaction "CTG_ARID"
+  }
+ }
+}

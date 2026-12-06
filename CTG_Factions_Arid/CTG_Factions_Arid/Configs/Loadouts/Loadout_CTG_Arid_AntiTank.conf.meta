@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5F469D370BE3C2AC}Configs/Loadouts/Loadout_CTG_Arid_AntiTank.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

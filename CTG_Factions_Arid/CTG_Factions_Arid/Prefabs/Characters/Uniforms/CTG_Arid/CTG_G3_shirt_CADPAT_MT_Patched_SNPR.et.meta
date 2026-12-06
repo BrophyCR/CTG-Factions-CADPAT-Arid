@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E339EE7E188E7F34}Prefabs/Characters/Uniforms/CTG_Arid/CTG_G3_shirt_CADPAT_MT_Patched_SNPR.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
