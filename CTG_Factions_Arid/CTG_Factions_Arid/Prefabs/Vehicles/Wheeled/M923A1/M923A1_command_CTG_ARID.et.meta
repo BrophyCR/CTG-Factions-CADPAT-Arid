@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DAA7AD0A798C1860}Prefabs/Vehicles/Wheeled/M923A1/M923A1_command_CTG_ARID.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
