@@ -3,7 +3,7 @@ GameEntity : "{5DC0FDC5D3E64BB6}Prefabs/Characters/Uniforms/CTG_Arid/CTG_G3_shir
  components {
   BaseLoadoutClothComponent "{5104869D194C627A}" {
    Slots {
-    RHS_LoadoutSlotInfo SleeveRightUpperVelcro {
+    RHS_LoadoutSlotInfo SleeveRightVelcro {
      Prefab "{30A37C0E9F6679E2}Prefabs/Items/Equipment/Patches/CTG/CTG_Patch_Role_GRN_P2.et"
     }
    }
