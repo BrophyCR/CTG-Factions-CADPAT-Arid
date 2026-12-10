@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F7C4EA12C62D4EB5}Prefabs/Systems/DeployableRadios/DeployableItemRadioReplacementCTG_ARID.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
