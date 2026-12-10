@@ -19,7 +19,7 @@ SCR_ChimeraCharacter : "{06DA438338C23717}Prefabs/Characters/CTG_Arid/Character_
    WeaponTemplate "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
-   WeaponTemplate "{9DB2F683D158F261}Prefabs/Weapons/MachineGuns/M249/LMG_minimi_black.et"
+   WeaponTemplate "{95F761AC8B0D420E}Prefabs/Weapons/MachineGuns/CTG_Arid/LMG_CTG_Arid_minimi_black_C79.et"
   }
   CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
    WeaponTemplate "{9C5C20FB0E01E64F}Prefabs/Weapons/Launchers/M72/Launcher_M72A3.et"
@@ -29,6 +29,36 @@ SCR_ChimeraCharacter : "{06DA438338C23717}Prefabs/Characters/CTG_Arid/Character_
   }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
+    ItemsInitConfigurationItem "{D59D87492B83481F}" {
+     TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/nerd2/Pouch_FILBE_doubleM4_1.et"
+     PrefabsToSpawn {
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
+     }
+    }
+    ItemsInitConfigurationItem "{2D96FE2A4B8C62C1}" {
+     TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/flex/Pouch_FILBE_doubleM4_2.et"
+     PrefabsToSpawn {
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
+     }
+    }
+    ItemsInitConfigurationItem "{393E574253EDA18A}" {
+     TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/filbe3/Pouch_FILBE_doubleM4_3.et"
+     PrefabsToSpawn {
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
+     }
+    }
+    ItemsInitConfigurationItem "{B4D51AD7BDE063E0}" {
+     TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/tako/Pouch_FILBE_doubleM4_2.et"
+     PrefabsToSpawn {
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
+     }
+    }
+    ItemsInitConfigurationItem "{582FFE1B54367B60}" {
+     TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/filbe2/Pouch_FILBE_doubleM4_3.et"
+     PrefabsToSpawn {
+      "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et" "{77931A76049826D6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855A1.et"
+     }
+    }
     ItemsInitConfigurationItem "{52F6D7E7EC20C28F}" {
      TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et/tako2/Pouch_Highspeed_Pistol.et"
      PrefabsToSpawn {
