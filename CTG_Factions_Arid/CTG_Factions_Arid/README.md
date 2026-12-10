@@ -1,10 +1,33 @@
-# CTG Factions Arid v1.4 – Canuck Tactical Group (Arid)
+# CTG Factions Arid v1.7 – Canuck Tactical Group (Arid)
 
 Adds the playable faction **Canuck Tactical Group (Arid)** (key `CTG_ARID`) as a **separate addon** from CTG Factions, for hot-weather / desert maps. Green CTG Factions stays on wooded maps. Addon GUID `0DC276B1CF53F956`, project ID `CTG_Factions_Arid`, own Workshop item (do not upload over CTG Factions `A0A2328730495772`).
 
 This is a complete standalone replacement for v1.0–v1.2. It is a **1:1 structural mirror of working CTG Factions v1.10**, with only the visual/kit differences listed below. Colin publishes it.
 
 **Roles (8 + Saved Kit last):** CTG Sniper, CTG Anti-Tank, CTG Rifleman, CTG Automatic Rifleman, CTG Breacher, CTG Grenadier, CTG Engineer, CTG Combat Medic, then CTG Saved Kit. Names keep the "CTG Rifleman" style under the Arid faction title. No Pilot, no Crewman.
+
+## What's new in v1.7
+- **Radio fix.** Every role carries `{D69684663E89D6EA}Radio_ANPRC152A_OLD.et` in its G3 role shirt again (v1.5 placement), replacing the vest radio that did not spawn.
+- **Black C79 Elcan** replaces the ACOG on every role and is added to the AR (new CTG Arid children of the vanilla M203 rifle and the Minimi; the AR optic slot needs a Workbench check).
+- **5.56 mags:** every AVS mag pouch on every role, AR and Sniper included, holds 2× PMAG. Sniper XM2010 mags from the vest moved to the backpack.
+- New dependencies: Pronto Hub `631A9C6C92283C44`, Prontos Attachments `64656BF043969017`.
+- Details: `CHANGELOG_v1_7.md`. Tests: `TEST_CHECKLIST_v1_7.md`.
+
+## What's new in v1.6.1
+- **Radio fix.** In v1.6 the radio never spawned, because it was aimed at the MBITR radio pouch attached to the rig. Every role now puts one `{C55821E8E86C074E}Prefabs/Items/Equipment/Radios/Radio_ANPRC152.et` (RHS Status Quo) in the AVS pouch preset's own storage: `TargetStorage "Vest/Vest_AVS_okinawa_Coy_6x9_3.et"`. This is the "Pouch Preset: AVS Pla…" container in the inventory. Nothing goes in the shirt.
+- Details: `CHANGELOG_v1_6_1.md`. Tests: `TEST_CHECKLIST_v1_6_1.md`.
+
+## What's new in v1.6
+- **One radio per role, in the vest radio pouch.** Every role now carries `{C55821E8E86C074E}Prefabs/Items/Equipment/Radios/Radio_ANPRC152.et` (RHS Status Quo) in the AVS rig's dedicated radio pouch `Vest/Vest_AVS_okinawa_Coy_6x9_3.et/MBITR/Pouch_AVS_MBITR_Radio_Coy.et`. The old `{D69684663E89D6EA}Radio_ANPRC152A_OLD.et` in the G3 shirt storage is removed on all 8 roles.
+- Details: `CHANGELOG_v1_6.md`. Tests: `TEST_CHECKLIST_v1_6.md`.
+
+## What's new in v1.5
+- **Right-sleeve patch order swapped on every role.** CTG group patch (NoMercy) now in `SleeveRightUpperVelcro`; role patch (`CTG_Patch_Role_<ROLE>_P2`) now in `SleeveRightVelcro`.
+- **Mobile spawns.** Two CTG Arid M934A1 command trucks (standard and MERDC) deploy a rear spawn point, and **AN/PRC-77 (CTG Arid)** is a deployable radio spawn for CTG Arid groups. New `CTG_Arid_Vehicles_EntityCatalog.conf`; radio added to the Arid arsenal catalog.
+- Details: `CHANGELOG_v1_5.md`. Tests: `TEST_CHECKLIST_v1_5.md`.
+
+## Credits
+- The mobile spawn code (command-truck mobile assembly and deployable AN/PRC-77 radio spawn) is adapted from CPO Factions by JDripstein, under the Arma Public License (APL).
 
 ## What's new in v1.4
 - **US-side content under the CTG_ARID chip.** `scripts/Game/CTG_Arid/CTG_ARID_FrontlineLabelAlias.c` aliases FACTION_US / FACTION_RHS_USAF / FACTION_CPO_US to `FACTION_CTG_ARID`, for the GM chip and for Frontline/COE2 build placement. US side only.

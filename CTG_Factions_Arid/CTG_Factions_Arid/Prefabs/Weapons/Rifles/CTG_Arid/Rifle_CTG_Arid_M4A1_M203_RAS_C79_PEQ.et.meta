@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{3C5608FCDCB763EE}Prefabs/Weapons/Rifles/CTG_Arid/Rifle_CTG_Arid_M4A1_M203_RAS_C79_PEQ.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
