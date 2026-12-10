@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{F1D7F08E2646FA88}Prefabs/Vehicles/Wheeled/M923A1/M923A1_combox_CTG_ARID.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}
