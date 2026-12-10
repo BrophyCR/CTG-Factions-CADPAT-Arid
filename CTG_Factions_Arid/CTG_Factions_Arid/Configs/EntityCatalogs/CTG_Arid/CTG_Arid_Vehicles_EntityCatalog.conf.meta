@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2800605492B21D10}Configs/EntityCatalogs/CTG_Arid/CTG_Arid_Vehicles_EntityCatalog.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}
